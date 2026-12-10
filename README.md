@@ -1,5 +1,5 @@
-﻿# DnD Map Builder · релізи
+# DnD Map Builder · Releases
 
-Тут лише готові інсталятори DnD Map Builder для Windows. Програма бере звідси автооновлення.
+This repository only hosts the ready-to-install Windows installers for DnD Map Builder. The app downloads its automatic updates from here.
 
-Завантажити: розділ **Releases** праворуч, файл `.exe` останньої версії.
+Download: open **Releases** on the right and get the `.exe` file of the latest version.
